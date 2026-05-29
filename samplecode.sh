@@ -1,1 +1,1 @@
-echo"Welcome to Accenture Learning"
+echo"Welcome to demo project"
